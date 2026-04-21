@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Unit 1: HTML Structure -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sparsh Gupta – About Me</title>
+
+  <!-- Unit 2: External CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Unit 2: Internal CSS (About page specific) -->
+  <style>
+    .about-name {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #a855f7, #ec4899);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 4px;
+    }
+    .about-sub {
+      color: #888aaa;
+      font-size: 0.9rem;
+    }
+    .progress-bar-wrap {
+      margin-top: 18px;
+    }
+    .progress-item {
+      margin-bottom: 14px;
+    }
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: rgba(240,240,255,0.8);
+    }
+    .progress-track {
+      height: 8px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #7c3aed, #ec4899);
+      transition: width 1.2s ease;
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">✦ Sparsh.dev</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="contact.php">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="hero" style="padding: 80px 40px 70px;">
+  <h1>About Me</h1>
+  <h2>The person behind the code</h2>
+</div>
+
+<main>
+
+  <div class="card">
+    <div class="profile-wrap">
+      <img
+        src="Photo.jpg"
+        alt="Profile photo of Sparsh Gupta"
+        class="profile-img"
+      />
+      <div class="about-name">Sparsh Gupta</div>
+      <p class="about-sub" style="margin-top: 4px;">📍 Rajasthan, India &nbsp;·&nbsp; 🎓 BTech CSE (1st Year)</p>
+    </div>
+
+    <h3>Who I Am</h3>
+
+    <p>
+      Hi! I'm Sparsh — a passionate Computer Science student who loves building apps,
+      websites, and exploring new technologies. This website is part of my Web Development
+      learning journey, and creating it has helped me understand real-world development concepts.
+    </p>
+    <p>
+      I enjoy solving problems, designing user interfaces, and turning ideas into real projects.
+      My goal is to become a skilled developer and eventually build impactful applications and games.
+    </p>
+
+    <table class="info-table">
+      <tr><td>Full Name</td><td>Sparsh Gupta</td></tr>
+      <tr><td>Age</td><td>19 years old</td></tr>
+      <tr><td>Course</td><td>BTech Computer Science</td></tr>
+      <tr><td>Specialization</td><td>Full Stack Development</td></tr>
+      <tr><td>Interests</td><td>Coding, Game Development, UI/UX Design</td></tr>
+      <tr><td>Email</td>
+          <td><a href="mailto:sparsh176@gmail.com" style="color:#a855f7; text-decoration:none;">sparsh176@gmail.com</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>My Skills</h2>
+    <h3>Technologies I'm Learning</h3>
+
+    <div class="skills-grid">
+      <span class="skill-tag tag-html" style="font-size:0.85rem;">⬡ HTML5</span>
+      <span class="skill-tag tag-css">⬡ CSS3</span>
+      <span class="skill-tag tag-js">⬡ JavaScript</span>
+      <span class="skill-tag tag-php">⬡ PHP</span>
+      <span class="skill-tag tag-other">⬡ Flutter</span>
+      <span class="skill-tag tag-other">⬡ Full Stack Development</span>
+    </div>
+
+    <div class="progress-bar-wrap">
+      <div class="progress-item">
+        <div class="progress-label"><span>HTML5</span><span>85%</span></div>
+        <div class="progress-track"><div class="progress-fill" style="width:85%;"></div></div>
+      </div>
+      <div class="progress-item">
+        <div class="progress-label"><span>CSS3</span><span>75%</span></div>
+        <div class="progress-track"><div class="progress-fill" style="width:75%; background:linear-gradient(90deg,#42a5f5,#06b6d4);"></div></div>
+      </div>
+      <div class="progress-item">
+        <div class="progress-label"><span>JavaScript</span><span>65%</span></div>
+        <div class="progress-track"><div class="progress-fill" style="width:65%; background:linear-gradient(90deg,#ffd740,#ff9800);"></div></div>
+      </div>
+      <div class="progress-item">
+        <div class="progress-label"><span>PHP</span><span>50%</span></div>
+        <div class="progress-track"><div class="progress-fill" style="width:50%; background:linear-gradient(90deg,#ce93d8,#ab47bc);"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Hobbies & Interests</h2>
+    <h3>What I Do Beyond Coding</h3>
+
+    <p>
+      When I'm not coding, I enjoy playing games, exploring new tech tools, and learning about
+      game development. I also like watching programming tutorials and building small projects
+      to improve my skills.
+    </p>
+
+    <a href="https://developer.mozilla.org" target="_blank"
+       style="color:#ec4899; font-weight:700; text-decoration:none; font-size:0.9rem;">
+      📚 Check out MDN Web Docs ↗
+    </a>
+  </div>
+
+  <div class="card">
+    <h2>Fun Fact Generator</h2>
+    <h3>JavaScript Interactive Demo – Unit 3</h3>
+
+    <p>Click below to reveal a random fun fact about me — powered by JavaScript!</p>
+
+    <button class="btn" onclick="showFact()">✦ Get a Fun Fact</button>
+
+    <div id="fact-box"><strong>Fun Fact:</strong> <span id="fact-text"></span></div>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 Sparsh Gupta &nbsp;·&nbsp; Built with <span>♥</span> for Web Dev Class</p>
+</footer>
+
+<script>
+  var facts = [
+    "I am learning Flutter along with web development.",
+    "I want to publish my own game on the Play Store.",
+    "I enjoy building both apps and websites.",
+    "I practice coding almost every day.",
+    "I love exploring new technologies and tools.",
+    "I once spent hours fixing a small bug — and learned a lot from it!"
+  ];
+
+  function showFact() {
+    var randomFact = facts[Math.floor(Math.random() * facts.length)];
+    document.getElementById("fact-text").textContent = randomFact;
+    document.getElementById("fact-box").style.display = "block";
+  }
+</script>
+
+</body>
+</html>

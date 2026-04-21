@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Unit 1: HTML Structure -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sparsh Gupta – Home</title>
+
+  <!-- Unit 2: External CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Unit 2: Internal CSS (only on Home page) -->
+  <style>
+    .unit-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+    .badge-u1 { background: rgba(255,112,67,0.15); color: #ff7043; border: 1px solid rgba(255,112,67,0.3); }
+    .badge-u2 { background: rgba(66,165,245,0.15); color: #42a5f5; border: 1px solid rgba(66,165,245,0.3); }
+    .badge-u3 { background: rgba(255,215,64,0.15); color: #ffd740; border: 1px solid rgba(255,215,64,0.3); }
+  </style>
+
+  <script>
+    window.onload = function () {
+      alert("👋 Welcome to My Personal Website!\nExplore my projects and learning journey in Web Development.");
+    };
+  </script>
+</head>
+<body>
+
+<nav>
+  <div class="logo">✦ Sparsh.dev</div>
+  <ul>
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.php">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <div class="hero-badge" style="color: #a855f7;">🚀 &nbsp;My Web Development Journey</div>
+
+  <h1>Hello, I'm<br/>Sparsh Gupta</h1>
+
+  <h2>Student &nbsp;·&nbsp; Developer &nbsp;·&nbsp; Learner</h2>
+
+  <p>
+    Welcome to my personal website — built as part of my learning journey in web development.
+    Here I explore HTML, CSS, JavaScript, and PHP while creating real-world projects.
+  </p>
+
+  <div class="hero-btns">
+    <a href="about.html" class="btn">Meet Me →</a>
+    <a href="contact.php" class="btn btn-outline">Get in Touch</a>
+  </div>
+</div>
+
+<main>
+
+  <div class="card">
+    <h2>About This Website <span class="unit-badge badge-u1">Unit 1</span></h2>
+    <h3>What You'll Find Here</h3>
+
+    <p>
+      This website showcases my skills in web development including HTML structure,
+      CSS styling, JavaScript interactivity, and PHP basics. Each section reflects
+      concepts I’ve learned and practiced during my course.
+    </p>
+    <p>
+      Use the navigation menu to explore the <strong style="color:#a855f7;">Home</strong>,
+      <strong style="color:#ec4899;">About</strong>, and <strong style="color:#06b6d4;">Contact</strong> pages.
+    </p>
+
+    <div class="highlight-box" style="border-left-color:#a855f7;">
+      💡 This website demonstrates <strong>real learning</strong> — combining design,
+      logic, and development skills in one project.
+    </div>
+
+    <div class="stat-row">
+      <div class="stat-pill"><div class="num">3</div><div class="lbl">Pages</div></div>
+      <div class="stat-pill"><div class="num">4</div><div class="lbl">Technologies</div></div>
+      <div class="stat-pill"><div class="num">CSS</div><div class="lbl">Styled</div></div>
+      <div class="stat-pill"><div class="num">PHP</div><div class="lbl">Backend</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Featured Image <span class="unit-badge badge-u1">Unit 1</span></h2>
+    <h3>HTML Image & Hyperlink Demo</h3>
+
+    <img
+      src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=900&q=80"
+      alt="Developer coding on a laptop – web development"
+      class="featured-img"
+    />
+
+    <p>
+      I enjoy building applications and websites where creativity meets logic.
+      Every project helps me improve my problem-solving skills and technical knowledge.
+    </p>
+
+    <a href="https://www.w3schools.com" target="_blank" class="btn btn-outline" style="font-size:0.85rem;">
+      Learn HTML at W3Schools ↗
+    </a>
+  </div>
+
+  <div class="card">
+    <h2>JavaScript Demo <span class="unit-badge badge-u3">Unit 3</span></h2>
+    <h3>Button Click Interaction</h3>
+
+    <p>
+      The alert you saw when the page loaded is an example of JavaScript execution.
+      Now click the button below to trigger another interactive event:
+    </p>
+
+    <button class="btn" onclick="showMessage()">Click Me! ✨</button>
+
+    <div id="js-message"></div>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 Sparsh Gupta &nbsp;·&nbsp; Built with <span>♥</span> for Web Development Practice &nbsp;·&nbsp; HTML · CSS · JS · PHP</p>
+</footer>
+
+<script>
+  function showMessage() {
+    var box = document.getElementById("js-message");
+    box.style.display = "block";
+    box.innerHTML = "🎉 JavaScript is working! You triggered an interactive event successfully.";
+  }
+</script>
+
+</body>
+</html>
